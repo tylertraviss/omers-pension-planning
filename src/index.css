@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* OMERS-inspired deep navy & blue palette */
+    --background: 0 0% 100%;
+    --foreground: 210 29% 13%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 29% 13%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 29% 13%;
+
+    /* Deep navy - OMERS primary brand */
+    --primary: 207 100% 15%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Light blue-gray surfaces */
+    --secondary: 210 25% 95%;
+    --secondary-foreground: 210 29% 13%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 210 10% 45%;
+
+    /* OMERS teal-blue accent */
+    --accent: 200 80% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
+    --ring: 207 100% 15%;
+
+    --radius: 0.5rem;
+
+    /* Custom tokens */
+    --omers-navy: 207 100% 15%;
+    --omers-blue: 207 85% 30%;
+    --omers-sky: 200 80% 40%;
+    --omers-light: 210 25% 97%;
+    --omers-gold: 40 90% 55%;
+    --omers-success: 152 60% 40%;
+    --omers-warning: 35 90% 55%;
+    --omers-danger: 0 72% 51%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(207 100% 15%), hsl(207 85% 25%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 25% 97%));
+    --shadow-card: 0 4px 24px -4px hsl(207 100% 15% / 0.08);
+    --shadow-elevated: 0 12px 40px -8px hsl(207 100% 15% / 0.15);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .omers-stat-value {
+    @apply text-4xl md:text-5xl font-bold tracking-tight;
+    color: hsl(var(--omers-navy));
+  }
+  .omers-stat-label {
+    @apply text-sm font-medium uppercase tracking-widest;
+    color: hsl(var(--muted-foreground));
+  }
+  .omers-section-label {
+    @apply text-xs font-semibold uppercase tracking-[0.2em];
+    color: hsl(var(--omers-sky));
+  }
+}
